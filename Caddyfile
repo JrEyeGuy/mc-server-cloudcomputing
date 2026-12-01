@@ -1,0 +1,9 @@
+:80 {
+    handle /api/* {
+        reverse_proxy backend:3000
+    }
+    handle {
+        root * /usr/share/caddy
+        file_server
+    }
+}

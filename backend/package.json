@@ -1,0 +1,9 @@
+{
+  "name": "mc-cloud-backend",
+  "version": "1.0.0",
+  "dependencies": {
+    "express": "^4.21.0",
+    "pg": "^8.13.0",
+    "rcon-client": "^4.2.5"
+  }
+}
