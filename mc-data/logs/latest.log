@@ -1,59 +1,69 @@
-[16:13:40] [ServerMain/INFO]: [bootstrap] Running Java 25 (OpenJDK 64-Bit Server VM 25.0.5.1+2-LTS; Eclipse Adoptium Temurin-25.0.5.1+2) on Linux 6.18.58.1-microsoft-standard-WSL2 (amd64)
-[16:13:40] [ServerMain/INFO]: [bootstrap] Loading Paper 1.21.4-232-ver/1.21.4@12d8fe0 (2025-06-09T10:15:42Z) for Minecraft 1.21.4
-[16:13:40] [ServerMain/INFO]: [PluginInitializerManager] Initializing plugins...
-[16:13:41] [ServerMain/INFO]: [PluginInitializerManager] Initialized 0 plugins
-[16:13:50] [ServerMain/INFO]: Environment: Environment[sessionHost=https://sessionserver.mojang.com, servicesHost=https://api.minecraftservices.com, name=PROD]
-[16:14:02] [ServerMain/INFO]: Loaded 1370 recipes
-[16:14:02] [ServerMain/INFO]: Loaded 1481 advancements
-[16:14:02] [ServerMain/INFO]: [MCTypeRegistry] Initialising converters for DataConverter...
-[16:14:03] [ServerMain/INFO]: [MCTypeRegistry] Finished initialising converters for DataConverter in 604.7ms
-[16:14:03] [Server thread/INFO]: Starting minecraft server version 1.21.4
-[16:14:03] [Server thread/INFO]: Loading properties
-[16:14:03] [Server thread/INFO]: This server is running Paper version 1.21.4-232-ver/1.21.4@12d8fe0 (2025-06-09T10:15:42Z) (Implementing API version 1.21.4-R0.1-SNAPSHOT)
-[16:14:03] [Server thread/INFO]: [spark] This server bundles the spark profiler. For more information please visit https://docs.papermc.io/paper/profiling
-[16:14:03] [Server thread/INFO]: Server Ping Player Sample Count: 12
-[16:14:03] [Server thread/INFO]: Using 4 threads for Netty based IO
-[16:14:05] [Server thread/INFO]: [MoonriseCommon] Paper is using 3 worker threads, 1 I/O threads
-[16:14:05] [Server thread/INFO]: [ChunkTaskScheduler] Chunk system is using population gen parallelism: true
-[16:14:06] [Server thread/INFO]: Default game type: SURVIVAL
-[16:14:06] [Server thread/INFO]: Generating keypair
-[16:14:06] [Server thread/INFO]: Starting Minecraft server on *:25565
-[16:14:06] [Server thread/INFO]: Using epoll channel type
-[16:14:06] [Server thread/INFO]: Paper: Using libdeflate (Linux x86_64) compression from Velocity.
-[16:14:06] [Server thread/INFO]: Paper: Using OpenSSL 3.x.x (Linux x86_64) cipher from Velocity.
-[16:14:06] [Server thread/INFO]: Server permissions file permissions.yml is empty, ignoring it
-[16:14:06] [Server thread/WARN]: **** SERVER IS RUNNING IN OFFLINE/INSECURE MODE!
-[16:14:06] [Server thread/WARN]: The server will make no attempt to authenticate usernames. Beware.
-[16:14:06] [Server thread/WARN]: While this makes the game possible to play without internet access, it also opens up the ability for hackers to connect with any username they choose.
-[16:14:06] [Server thread/WARN]: To change this, set "online-mode" to "true" in the server.properties file.
-[16:14:06] [Server thread/INFO]: Preparing level "world"
-[16:14:07] [Server thread/INFO]: Preparing start region for dimension minecraft:overworld
-[16:14:08] [Server thread/INFO]: Preparing spawn area: 0%
-[16:14:08] [Server thread/INFO]: Preparing spawn area: 0%
-[16:14:09] [Server thread/INFO]: Preparing spawn area: 2%
-[16:14:09] [Server thread/INFO]: Preparing spawn area: 2%
-[16:14:10] [Server thread/INFO]: Preparing spawn area: 2%
-[16:14:10] [Server thread/INFO]: Time elapsed: 2280 ms
-[16:14:10] [Server thread/INFO]: Preparing start region for dimension minecraft:the_nether
-[16:14:10] [Server thread/INFO]: Preparing spawn area: 0%
-[16:14:10] [Server thread/INFO]: Time elapsed: 206 ms
-[16:14:10] [Server thread/INFO]: Preparing start region for dimension minecraft:the_end
-[16:14:10] [Server thread/INFO]: Preparing spawn area: 0%
-[16:14:10] [Server thread/INFO]: Time elapsed: 164 ms
-[16:14:10] [Server thread/INFO]: [spark] Starting background profiler...
-[16:14:11] [Server thread/INFO]: Done preparing level "world" (4.743s)
-[16:14:11] [Server thread/INFO]: Starting remote control listener
-[16:14:11] [Server thread/INFO]: Thread RCON Listener started
-[16:14:11] [Server thread/INFO]: RCON running on 0.0.0.0:25575
-[16:14:11] [Server thread/INFO]: Running delayed init tasks
-[16:14:11] [Server thread/INFO]: Done (34.882s)! For help, type "help"
-[16:15:13] [User Authenticator #0/INFO]: UUID of player JrEyeGuy is e6303ad0-9a31-3d4b-b438-17c6c0450842
-[16:15:14] [Server thread/INFO]: JrEyeGuy joined the game
-[16:15:14] [Server thread/INFO]: JrEyeGuy[/172.18.0.1:37836] logged in with entity id 89 at ([world]171.25910166745857, 72.0, 193.90487564680663)
-[16:15:26] [Server thread/INFO]: JrEyeGuy lost connection: Disconnected
-[16:15:27] [Server thread/INFO]: JrEyeGuy left the game
-[16:15:32] [User Authenticator #0/INFO]: UUID of player JrEyeGuy is e6303ad0-9a31-3d4b-b438-17c6c0450842
-[16:15:33] [Server thread/INFO]: JrEyeGuy joined the game
-[16:15:33] [Server thread/INFO]: JrEyeGuy[/172.18.0.1:42536] logged in with entity id 219 at ([world]171.86621524370753, 72.0, 192.51061375403458)
-[16:15:35] [Server thread/INFO]: JrEyeGuy lost connection: Disconnected
-[16:15:35] [Server thread/INFO]: JrEyeGuy left the game
+[16:30:03] [ServerMain/INFO]: [bootstrap] Running Java 25 (OpenJDK 64-Bit Server VM 25.0.5.1+2-LTS; Eclipse Adoptium Temurin-25.0.5.1+2) on Linux 6.18.58.1-microsoft-standard-WSL2 (amd64)
+[16:30:03] [ServerMain/INFO]: [bootstrap] Loading Paper 1.21.4-232-ver/1.21.4@12d8fe0 (2025-06-09T10:15:42Z) for Minecraft 1.21.4
+[16:30:03] [ServerMain/INFO]: [PluginInitializerManager] Initializing plugins...
+[16:30:04] [ServerMain/INFO]: [PluginInitializerManager] Initialized 0 plugins
+[16:30:12] [ServerMain/INFO]: Environment: Environment[sessionHost=https://sessionserver.mojang.com, servicesHost=https://api.minecraftservices.com, name=PROD]
+[16:30:23] [ServerMain/INFO]: Loaded 1370 recipes
+[16:30:23] [ServerMain/INFO]: Loaded 1481 advancements
+[16:30:23] [ServerMain/INFO]: [MCTypeRegistry] Initialising converters for DataConverter...
+[16:30:24] [ServerMain/INFO]: [MCTypeRegistry] Finished initialising converters for DataConverter in 666.3ms
+[16:30:24] [Server thread/INFO]: Starting minecraft server version 1.21.4
+[16:30:24] [Server thread/INFO]: Loading properties
+[16:30:24] [Server thread/INFO]: This server is running Paper version 1.21.4-232-ver/1.21.4@12d8fe0 (2025-06-09T10:15:42Z) (Implementing API version 1.21.4-R0.1-SNAPSHOT)
+[16:30:25] [Server thread/INFO]: [spark] This server bundles the spark profiler. For more information please visit https://docs.papermc.io/paper/profiling
+[16:30:25] [Server thread/INFO]: Using 4 threads for Netty based IO
+[16:30:25] [Server thread/INFO]: Server Ping Player Sample Count: 12
+[16:30:27] [Server thread/INFO]: [MoonriseCommon] Paper is using 3 worker threads, 1 I/O threads
+[16:30:27] [Server thread/INFO]: [ChunkTaskScheduler] Chunk system is using population gen parallelism: true
+[16:30:28] [Server thread/INFO]: Default game type: SURVIVAL
+[16:30:28] [Server thread/INFO]: Generating keypair
+[16:30:28] [Server thread/INFO]: Starting Minecraft server on *:25565
+[16:30:28] [Server thread/INFO]: Using epoll channel type
+[16:30:28] [Server thread/INFO]: Paper: Using libdeflate (Linux x86_64) compression from Velocity.
+[16:30:28] [Server thread/INFO]: Paper: Using OpenSSL 3.x.x (Linux x86_64) cipher from Velocity.
+[16:30:28] [Server thread/INFO]: Server permissions file permissions.yml is empty, ignoring it
+[16:30:28] [Server thread/WARN]: **** SERVER IS RUNNING IN OFFLINE/INSECURE MODE!
+[16:30:28] [Server thread/WARN]: The server will make no attempt to authenticate usernames. Beware.
+[16:30:28] [Server thread/WARN]: While this makes the game possible to play without internet access, it also opens up the ability for hackers to connect with any username they choose.
+[16:30:28] [Server thread/WARN]: To change this, set "online-mode" to "true" in the server.properties file.
+[16:30:28] [Server thread/INFO]: Preparing level "world"
+[16:30:30] [Server thread/INFO]: Preparing start region for dimension minecraft:overworld
+[16:30:30] [Server thread/INFO]: Preparing spawn area: 0%
+[16:30:30] [Server thread/INFO]: Preparing spawn area: 0%
+[16:30:32] [Server thread/INFO]: Preparing spawn area: 0%
+[16:30:32] [Server thread/INFO]: Preparing spawn area: 0%
+[16:30:32] [Server thread/INFO]: Preparing spawn area: 0%
+[16:30:32] [Server thread/INFO]: Time elapsed: 2417 ms
+[16:30:32] [Server thread/INFO]: Preparing start region for dimension minecraft:the_nether
+[16:30:32] [Server thread/INFO]: Preparing spawn area: 0%
+[16:30:32] [Server thread/INFO]: Time elapsed: 182 ms
+[16:30:32] [Server thread/INFO]: Preparing start region for dimension minecraft:the_end
+[16:30:32] [Server thread/INFO]: Preparing spawn area: 0%
+[16:30:32] [Server thread/INFO]: Time elapsed: 146 ms
+[16:30:33] [Server thread/INFO]: [spark] Starting background profiler...
+[16:30:33] [Server thread/INFO]: Done preparing level "world" (4.791s)
+[16:30:33] [Server thread/INFO]: Starting remote control listener
+[16:30:33] [Server thread/INFO]: Thread RCON Listener started
+[16:30:33] [Server thread/INFO]: RCON running on 0.0.0.0:25575
+[16:30:33] [Server thread/INFO]: Running delayed init tasks
+[16:30:33] [Server thread/INFO]: Done (33.763s)! For help, type "help"
+[16:36:32] [User Authenticator #0/INFO]: UUID of player JrEyeGuy is e6303ad0-9a31-3d4b-b438-17c6c0450842
+[16:36:32] [Server thread/INFO]: JrEyeGuy joined the game
+[16:36:32] [Server thread/INFO]: JrEyeGuy[/172.18.0.1:51230] logged in with entity id 130 at ([world]173.10551286405646, 72.0, 191.35840527403914)
+[16:36:39] [Server thread/WARN]: Can't keep up! Is the server overloaded? Running 2550ms or 51 ticks behind
+[16:41:42] [Server thread/INFO]: JrEyeGuy lost connection: Disconnected
+[16:41:42] [Server thread/INFO]: JrEyeGuy left the game
+[16:41:43] [User Authenticator #1/INFO]: UUID of player JrEyeGuy is e6303ad0-9a31-3d4b-b438-17c6c0450842
+[16:41:43] [Server thread/INFO]: JrEyeGuy joined the game
+[16:41:43] [Server thread/INFO]: JrEyeGuy[/172.18.0.1:59574] logged in with entity id 788 at ([world]164.48653285863094, 71.0, 188.1512514941602)
+[16:41:45] [Server thread/INFO]: JrEyeGuy lost connection: Disconnected
+[16:41:45] [Server thread/INFO]: JrEyeGuy left the game
+[16:41:54] [User Authenticator #1/INFO]: UUID of player JrEyeGuy is e6303ad0-9a31-3d4b-b438-17c6c0450842
+[16:41:54] [Server thread/INFO]: JrEyeGuy joined the game
+[16:41:54] [Server thread/INFO]: JrEyeGuy[/172.18.0.1:54704] logged in with entity id 790 at ([world]164.48653285863094, 71.0, 188.1512514941602)
+[16:41:55] [Server thread/INFO]: JrEyeGuy lost connection: Disconnected
+[16:41:55] [Server thread/INFO]: JrEyeGuy left the game
+[16:47:10] [RCON Listener #1/INFO]: Thread RCON Client /172.18.0.4 started
+[16:47:10] [RCON Client /172.18.0.4 #2/INFO]: Thread RCON Client /172.18.0.4 shutting down
+[16:47:33] [RCON Listener #1/INFO]: Thread RCON Client /172.18.0.4 started
+[16:47:33] [RCON Client /172.18.0.4 #3/INFO]: Thread RCON Client /172.18.0.4 shutting down
