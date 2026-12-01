@@ -21,7 +21,7 @@ services:
     restart: unless-stopped
     environment:
       DATABASE_URL: "postgres://mcadmin:secretpass@db:5432/mchost"
-      PUBLIC_MC_IP: "100.103.34.105:25565:25565" # Replace with your actual MagicDNS name
+      PUBLIC_MC_IP: "100.103.34.105:25565" # Replace with your actual MagicDNS name
       ADMIN_PASSWORD: "admin123"
       RCON_HOST: "mc"
       RCON_PORT: "25575"
