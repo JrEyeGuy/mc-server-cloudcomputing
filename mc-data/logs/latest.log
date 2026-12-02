@@ -67,3 +67,38 @@
 [16:47:10] [RCON Client /172.18.0.4 #2/INFO]: Thread RCON Client /172.18.0.4 shutting down
 [16:47:33] [RCON Listener #1/INFO]: Thread RCON Client /172.18.0.4 started
 [16:47:33] [RCON Client /172.18.0.4 #3/INFO]: Thread RCON Client /172.18.0.4 shutting down
+[17:32:43] [RCON Listener #1/INFO]: Thread RCON Client /0:0:0:0:0:0:0:1 started
+[17:32:43] [Server thread/INFO]: [Rcon: Stopping the server]
+[17:32:43] [Server thread/INFO]: Stopping server
+[17:32:43] [RCON Client /0:0:0:0:0:0:0:1 #4/INFO]: Thread RCON Client /0:0:0:0:0:0:0:1 shutting down
+[17:32:43] [Server thread/INFO]: Saving players
+[17:32:44] [Server thread/INFO]: Saving worlds
+[17:32:44] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:overworld
+[17:32:44] [Server thread/INFO]: [ChunkHolderManager] Waiting 60s for chunk system to halt for world 'world'
+[17:32:44] [Server thread/INFO]: [ChunkHolderManager] Halted chunk system for world 'world'
+[17:32:44] [Server thread/INFO]: [ChunkHolderManager] Saving all chunkholders for world 'world'
+[17:32:44] [Server thread/INFO]: [ChunkHolderManager] Saved 0 block chunks, 83 entity chunks, 0 poi chunks in world 'world' in 0.10s
+[17:32:44] [Server thread/INFO]: [ChunkHolderManager] Waiting 60s for chunk I/O to halt for world 'world'
+[17:32:44] [Server thread/INFO]: [ChunkHolderManager] Halted I/O scheduler for world 'world'
+[17:32:44] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world_nether]'/minecraft:the_nether
+[17:32:44] [Server thread/INFO]: [ChunkHolderManager] Waiting 60s for chunk system to halt for world 'world_nether'
+[17:32:44] [Server thread/INFO]: [ChunkHolderManager] Halted chunk system for world 'world_nether'
+[17:32:44] [Server thread/INFO]: [ChunkHolderManager] Saving all chunkholders for world 'world_nether'
+[17:32:44] [Server thread/INFO]: [ChunkHolderManager] Saved 0 block chunks, 0 entity chunks, 0 poi chunks in world 'world_nether' in 0.01s
+[17:32:44] [Server thread/INFO]: [ChunkHolderManager] Waiting 60s for chunk I/O to halt for world 'world_nether'
+[17:32:44] [Server thread/INFO]: [ChunkHolderManager] Halted I/O scheduler for world 'world_nether'
+[17:32:44] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world_the_end]'/minecraft:the_end
+[17:32:44] [Server thread/INFO]: [ChunkHolderManager] Waiting 60s for chunk system to halt for world 'world_the_end'
+[17:32:44] [Server thread/INFO]: [ChunkHolderManager] Halted chunk system for world 'world_the_end'
+[17:32:44] [Server thread/INFO]: [ChunkHolderManager] Saving all chunkholders for world 'world_the_end'
+[17:32:44] [Server thread/INFO]: [ChunkHolderManager] Saved 0 block chunks, 10 entity chunks, 0 poi chunks in world 'world_the_end' in 0.02s
+[17:32:44] [Server thread/INFO]: [ChunkHolderManager] Waiting 60s for chunk I/O to halt for world 'world_the_end'
+[17:32:44] [Server thread/INFO]: [ChunkHolderManager] Halted I/O scheduler for world 'world_the_end'
+[17:32:44] [Server thread/INFO]: ThreadedAnvilChunkStorage (world): All chunks are saved
+[17:32:44] [Server thread/INFO]: ThreadedAnvilChunkStorage (DIM-1): All chunks are saved
+[17:32:44] [Server thread/INFO]: ThreadedAnvilChunkStorage (DIM1): All chunks are saved
+[17:32:44] [Server thread/INFO]: ThreadedAnvilChunkStorage: All dimensions are saved
+[17:32:44] [Server thread/INFO]: Waiting for I/O tasks to complete...
+[17:32:44] [Server thread/INFO]: All I/O tasks to complete
+[17:32:44] [Server thread/INFO]: [MoonriseCommon] Awaiting termination of worker pool for up to 60s...
+[17:32:44] [Server thread/INFO]: [MoonriseCommon] Awaiting termination of I/O pool for up to 60s...
